@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "353235973090",
+    "project_id": "mercadopop-f3b79",
+    "storage_bucket": "mercadopop-f3b79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353235973090:android:12ceecd7276eff32d43fbb",
+        "android_client_info": {
+          "package_name": "com.example.mercadopop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3l5knJnowqvWyVqXLIXa7FSMb4dfxZts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353235973090:android:2954677a09e1b161d43fbb",
+        "android_client_info": {
+          "package_name": "com.galeas.mercado"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3l5knJnowqvWyVqXLIXa7FSMb4dfxZts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
